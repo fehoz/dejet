@@ -1,0 +1,4 @@
+[project]
+name = "dejet"
+version = "0.1.0"
+description = "dejet: compact sql utility for row histogram (python)"
